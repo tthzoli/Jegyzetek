@@ -32,7 +32,7 @@ Kristó Gyula: _Magyarország története 895–1301_. Bp., 2003. 26–89. o.
 
 Kristó Gyula – Makk Ferenc: _A kilencedik és a tizedik század története_. Bp., 2001.
 
-Sudár Balázs – Petkes Zsolt (szerk.): _Magyar_ _ő__störténet sorozat_. Vol. 1–6. Bp., 2014–2018.
+Sudár Balázs – Petkes Zsolt (szerk.): _Magyar_ _őstörténet sorozat_. Vol. 1–6. Bp., 2014–2018.
 
 ### Tematika
 #### 1. óra. Bevezetés. Az irodalomjegyzék és tematika bemutatása, a számonkérések menetének tisztázása.
