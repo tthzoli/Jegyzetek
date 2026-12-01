@@ -47,7 +47,7 @@ Sz. Jónás Ilona (szerk.): _Középkori egyetemes történeti szöveggy__ű__jt
 ### Ajánlott irodalom:
 Benke József: _Az arabok története_. Budapest: Kossuth, 1987.
 
-Cahen, Claude: _Az iszlám. A kezdetekt__ől az Oszmán Birodalom létrejöttéig_. Budapest: Gondolta, 1989.
+#### Cahen, Claude: Az iszlám. A kezdetektől az Oszmán Birodalom létrejöttéig_. Budapest: Gondolta, 1989.
 
 Goldschmidt Jr., Arthur: _A Közel-Kelet rövid története_. Budapest: Maecenas, 1997.
 
@@ -68,3 +68,5 @@ Simon Róbert: _Iszlám kulturális lexikon_. Budapest: Corvina, 2009.
 Robinson, Francis: _Az iszlám világ atlasza_. Budapest: Helikon, 1996.
 
 Watt, William Montgomery: _Az iszlám rövid története_. Budapest: Akkord, 2000.
+
+#### Kennedy, Hugh (Hugh N.): The Prophet and the age of the Caliphates
