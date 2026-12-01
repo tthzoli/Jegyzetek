@@ -1,8 +1,6 @@
-Szóbeli tételek
-
+#### Szóbeli tételek
 - Középkori egyház
 - A középkor fogalma
-
 - Középkori telepes mozgalmak
 - Művelődés és tudomány
 - A hűbériség általános jellemzői
